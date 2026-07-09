@@ -1,0 +1,14 @@
+Debug/
+.idea/
+.settings/
+新建文件夹/
+
+*.o
+*.d
+*.d_raw
+*.out
+*.map
+*_linkInfo.xml
+
+*.log
+*.tmp
